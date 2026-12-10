@@ -4,14 +4,7 @@ I like turning coffee into clean APIs, tidy interfaces and apps that feel good i
 
 ---
 
-### What I do
 
-- 🧱 **Back end:** C# and .NET APIs with Entity Framework Core and PostgreSQL
-- 🖥️ **Web:** Vue 3 and Vuetify, with proper right-to-left Arabic layouts
-- 📱 **Mobile:** Flutter apps with Firebase push notifications and biometric sign-in
-- 🧪 **Quality:** tests where it matters, and profiling on a real phone before I optimise
-
-### My toolbox
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat&logo=dotnet&logoColor=white)
